@@ -64,9 +64,9 @@
       <h2>Scout MCP inside Cursor.</h2>
       <p class="lead">Cursor points at OpenScout's canonical MCP server instead of introducing a second broker or tool implementation.</p>
       <dl class="rows">
-        <div class="row"><dt>messages_send</dt><dd>Send a tell, FYI, status update, or wake message to a Scout-known agent or channel.</dd></div>
-        <div class="row"><dt>ask</dt><dd>Create owned Scout work and return durable conversation, message, flight, and work item identifiers.</dd></div>
-        <div class="row"><dt>agents_search</dt><dd>Discover routable Scout agents and resolve handles when a target is unknown or ambiguous.</dd></div>
+        <div class="row"><dt>ask</dt><dd>Create owned Scout work and return durable conversation, message, flight, and work item identifiers. Pass <code>fyi: true</code> for an FYI or status update.</dd></div>
+        <div class="row"><dt>wait</dt><dd>Wait briefly for a returned flight to finish. <code>flight_get</code> reads its state without waiting.</dd></div>
+        <div class="row"><dt>agent_search</dt><dd>Discover routable Scout agents and resolve handles when a target is unknown or ambiguous.</dd></div>
       </dl>
     </section>
 
