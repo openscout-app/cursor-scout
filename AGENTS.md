@@ -36,7 +36,7 @@ and `cursor-agent` start `scout mcp`.
 
 ## Commits and pull requests
 
-- Commit subjects use gitmoji: `🐛 Keep the existing entry without --force`.
+- Commit subjects are plain sentences, without gitmoji: `Keep the existing entry without --force`.
 - Do not add AI co-author trailers or "Generated with" lines.
 - Push a branch to `openscout-app/cursor-scout` and open a pull request into
   `main`.
