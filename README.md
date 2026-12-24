@@ -9,7 +9,7 @@
 
 # Scout for Cursor
 
-Give Cursor agents Scout discovery, messages, asks, and broker-backed coordination through Cursor's MCP config.
+Give Cursor agents Scout discovery, messages, asks, cross-harness session search, and runtime-backed coordination through Cursor's MCP config.
 
 [Website](https://openscout-app.github.io/cursor-scout/) · [Install](#install) · [First ask](#first-ask) · [OpenScout](https://openscout.app) · [All integrations](https://github.com/openscout-app)
 
@@ -64,6 +64,18 @@ Use Scout to ask a Codex agent in /path/to/repo to review this selection.
 ```
 
 Keep the returned handle for follow-up.
+
+## Find past work
+
+Scout is more than cross-agent `ask`. It indexes and searches native harness sessions across harnesses and hosts, so Cursor can answer "where did we have that conversation?", "where's my stuff?" and "what was going on with X?".
+
+```text
+Search past sessions through Scout for where we decided the billing migration.
+```
+
+- `scout search index --days 7`, then `scout search query "billing migration"`: indexed session history (Claude Code, Codex, Antigravity, Kimi). Add `--harness <id>`, or `--on <host>` for another host's index.
+- `scout radar --all-hosts --query "billing"` (MCP `session_radar`, then `session_peek`): live and recent sessions from every observed harness, read without interrupting them.
+- `scout locate "<clues>"` (MCP `search`): the agent, session or host to continue with.
 
 ## How it works
 
