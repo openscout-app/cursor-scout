@@ -30,8 +30,10 @@ Set up Scout first:
 ```bash
 bun add -g @openscout/scout
 scout setup
-scout up
+scout doctor
 ```
+
+`scout setup` starts the local runtime; there is no separate start step.
 
 Then, from a clone of this repository:
 
