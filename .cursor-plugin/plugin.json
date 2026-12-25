@@ -1,0 +1,23 @@
+{
+  "name": "cursor-scout",
+  "displayName": "Scout",
+  "version": "0.2.0",
+  "description": "Ask other coding agents for work from Cursor, follow the result, and search past sessions across harnesses and hosts. Runs the Scout MCP server on your computer.",
+  "author": {
+    "name": "OpenScout"
+  },
+  "homepage": "https://openscout.app/cursor",
+  "repository": "https://github.com/openscout-app/cursor-scout",
+  "license": "Apache-2.0",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "scout",
+    "openscout",
+    "agents",
+    "coordination",
+    "mcp",
+    "claude code",
+    "codex"
+  ],
+  "mcpServers": "mcp.json"
+}

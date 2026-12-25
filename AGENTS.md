@@ -1,8 +1,8 @@
 # Scout for Cursor
 
 This repository is the Cursor integration for Scout. It is public. It holds
-the Cursor MCP configuration, an installer, and documentation that make Cursor
-and `cursor-agent` start `scout mcp`.
+the Cursor plugin, the MCP configuration, an installer, and documentation that
+make Cursor and `cursor-agent` start `scout mcp`.
 
 ## Where work goes
 
@@ -15,6 +15,10 @@ and `cursor-agent` start `scout mcp`.
 
 | Path | Holds |
 | --- | --- |
+| `.cursor-plugin/plugin.json` | The Cursor plugin manifest |
+| `mcp.json` | The MCP server that the plugin adds. It runs the launcher with `node` |
+| `scripts/run-scout-mcp.mjs` | The plugin's launcher. Raise its Scout pin with each core release |
+| `scripts/plugin.test.mjs` | Manifest and launcher tests |
 | `.cursor/mcp.json` | Project-level Cursor configuration for local tests |
 | `scripts/install.mjs` | Writes the `scout` entry into the global or project Cursor configuration |
 | `scripts/install.test.mjs` | Installer tests |
@@ -24,6 +28,7 @@ and `cursor-agent` start `scout mcp`.
 
 - The installer must not replace a different `scout` entry unless the user
   passes `--force`. `--dry-run` must write nothing.
+- Keep the version in `package.json` and `.cursor-plugin/plugin.json` the same.
 - Do not claim guaranteed distributed delivery.
 - Scout is for high-trust local developer use. Do not claim enterprise,
   compliance, or multi-tenant readiness.

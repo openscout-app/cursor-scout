@@ -11,7 +11,7 @@
 
 Give Cursor agents Scout discovery, messages, asks, cross-harness session search, and runtime-backed coordination through Cursor's MCP config.
 
-[Website](https://openscout-app.github.io/cursor-scout/) · [Install](#install) · [First ask](#first-ask) · [OpenScout](https://openscout.app) · [All integrations](https://github.com/openscout-app)
+[Website](https://openscout.app/cursor) · [Install](#install) · [First ask](#first-ask) · [OpenScout](https://openscout.app) · [All integrations](https://github.com/openscout-app)
 
 <!-- scout-illustration:start -->
 <p align="center">
@@ -83,6 +83,10 @@ Cursor launches OpenScout's existing stdio MCP server, `scout mcp`. This repo
 does not implement a second Scout MCP server; it provides the Cursor host
 packaging, config, docs, and install helpers.
 
+- `.cursor-plugin/plugin.json` and `mcp.json`: the Cursor plugin, which starts
+  `scripts/run-scout-mcp.mjs`
+- `scripts/run-scout-mcp.mjs`: finds `scout`, or runs a pinned
+  `bunx @openscout/scout` when it is not installed, and starts `scout mcp`
 - `.cursor/mcp.json`: project-level Cursor MCP config for local testing
 - `scripts/install.mjs`: installer for Cursor global or project MCP config
 - `docs/index.html`: the project page served by GitHub Pages
@@ -127,3 +131,7 @@ bun run check
 cursor-agent mcp list
 cursor-agent mcp list-tools scout
 ```
+
+## License
+
+[Apache-2.0](./LICENSE)
