@@ -1,13 +1,13 @@
 {
   "name": "cursor-scout",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "license": "UNLICENSED",
-  "description": "Cursor MCP config and installer for OpenScout.",
+  "license": "Apache-2.0",
+  "description": "Cursor plugin, MCP config, and installer for OpenScout.",
   "scripts": {
     "install:global": "node scripts/install.mjs --global",
     "install:project": "node scripts/install.mjs --project .",
-    "check": "node --check scripts/install.mjs && node --test scripts/install.test.mjs"
+    "check": "node --check scripts/install.mjs && node --check scripts/run-scout-mcp.mjs && node --test scripts/install.test.mjs scripts/plugin.test.mjs"
   }
 }
