@@ -1,5 +1,5 @@
 {
-  "name": "cursor-scout",
+  "name": "scout",
   "displayName": "Scout",
   "version": "0.2.0",
   "description": "Ask other coding agents for work from Cursor, follow the result, and search past sessions across harnesses and hosts. Runs the Scout MCP server on your computer.",
